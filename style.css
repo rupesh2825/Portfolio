@@ -1,0 +1,53 @@
+.text-center .fw-bold{
+    background: linear-gradient(135deg,blue,rgb(145, 20, 131),rgb(207, 78, 78));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+.text-center .fw-bold h1{
+    font-size: 4rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.text-center .button-group .btn:hover{
+    background-color: black;
+    color: white;
+}
+
+.text-center .button-group .btn{
+    border: 1px solid black;
+    width: 15rem;
+    height: 3rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.text-center .profile {
+    position: relative;
+    height: 75vw;
+    width: 75vw;
+    border-radius: 1vw;
+    margin-top: 3vw;
+    max-height: 19rem;
+    max-width: 20rem;
+}
+.text-center .bg-gradient-primary-to-secondary {
+    background: #1e30f3;
+    background: linear-gradient(135deg, #1e30f3 , #cb2578, rgb(218, 9, 173));
+}
+
+.text-center .profile .profile-img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-height: 56rem;
+    object-fit: content;
+    padding-bottom: 2rem;
+}
+
+.icon-c{
+    background: linear-gradient(135deg, #1e30f3 , #cb2578, rgb(218, 9, 173));
+    border-radius: 3px;
+    padding: 4px;
+    padding-bottom: 2px;
+}
